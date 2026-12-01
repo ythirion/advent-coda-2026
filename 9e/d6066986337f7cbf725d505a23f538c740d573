@@ -1,0 +1,29 @@
+README.md
+  h_0a88d9aba8622a 8-9
+  h_0a88d9aba8622a 6-7
+day-01/build.gradle.kts
+  h_0a88d9aba8622a 1-29
+day-01/gradle.properties
+  h_0a88d9aba8622a 1
+day-01/gradle/wrapper/gradle-wrapper.properties
+  h_0a88d9aba8622a 1-7
+day-01/gradlew
+  h_0a88d9aba8622a 1-251
+day-01/gradlew.bat
+  h_0a88d9aba8622a 1-94
+day-01/src/test/kotlin/MessageTests.kt
+  h_0a88d9aba8622a 1-49
+day-01/src/test/resources/message
+  h_0a88d9aba8622a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9ed6066986337f7cbf725d505a23f538c740d573",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
