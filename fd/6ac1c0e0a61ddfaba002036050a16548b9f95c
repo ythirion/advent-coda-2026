@@ -1,0 +1,21 @@
+README.md
+  h_0a88d9aba8622a 7,10
+  h_0a88d9aba8622a 6,8-9
+day-02/pom.xml
+  h_0a88d9aba8622a 1-59
+day-02/src/main/java/enfants/ChildBehaviorEvaluator.java
+  h_0a88d9aba8622a 1-55
+day-02/src/test/java/enfants/SantaRegistryTests.java
+  h_0a88d9aba8622a 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fd6ac1c0e0a61ddfaba002036050a16548b9f95c",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
