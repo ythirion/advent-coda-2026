@@ -1,0 +1,29 @@
+README.md
+  h_0a88d9aba8622a 12
+  h_0a88d9aba8622a 11
+day-04/.scalafmt.conf
+  h_0a88d9aba8622a 1-20
+day-04/build.sbt
+  h_0a88d9aba8622a 1-5
+day-04/project/build.properties
+  h_0a88d9aba8622a 1
+day-04/src/main/scala/traineau/Clochette.scala
+  h_0a88d9aba8622a 1-44
+day-04/src/test/resources/clochettes
+  h_0a88d9aba8622a 1-10000
+day-04/src/test/scala/traineau/ClochetteTest.scala
+  h_0a88d9aba8622a 1-45
+day-04/src/test/scala/traineau/FileUtils.scala
+  h_0a88d9aba8622a 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c9f3d2431ca8fc3b82650b56841c13cf0b325327",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
