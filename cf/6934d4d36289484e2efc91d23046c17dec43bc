@@ -1,0 +1,21 @@
+README.md
+  s_9553cc8dfe1ed7::t_e470322c26cd42 12-13
+day-05/README.md
+  s_9553cc8dfe1ed7::t_ab36cd3a2eead6 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cf6934d4d36289484e2efc91d23046c17dec43bc",
+  "prompts": {},
+  "sessions": {
+    "s_9553cc8dfe1ed7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9d9fa7c2-c4ef-48b8-8e82-da7e71e7c567",
+        "model": "unknown"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
