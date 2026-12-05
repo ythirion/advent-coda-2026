@@ -10,3 +10,4 @@ Ce repository contient mes résolutions du [calendrier de l'Avent Coda](https://
 | 02       | [Le registre corrompu](day-02/src/main/java/enfants/ChildBehaviorEvaluator.java) | ☕️ `java`        |
 | 03       | [Une histoire de sauvegarde](day-03/schedule.sh)                                 | 🐚 `shell`       |
 | 04       | [Un rythme instable](day-04/src/main/scala/traineau/Clochette.scala)             | 🗼 `scala`       |
+| 05       | [Un classement sous influence](day-05/README.md)             | 📊 `sql`       |
