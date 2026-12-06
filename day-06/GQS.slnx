@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GQS.Tests/GQS.Tests.csproj" />
+  <Project Path="GQS/GQS.csproj" />
+</Solution>
