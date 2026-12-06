@@ -1,0 +1,37 @@
+day-06/GQS.Tests/GQS.Tests.csproj
+  s_de79831ce76c3c::t_d5471388b3a5f0 18-23
+  s_de79831ce76c3c::t_1ea110fe1cf3ec 15-17
+  s_de79831ce76c3c::t_f137383dc953eb 24-26
+day-06/global.json
+  s_de79831ce76c3c::t_d5471388b3a5f0 1-5
+day-06/GQS.Tests/gqs.txt
+  s_9553cc8dfe1ed7::t_f4b07097c9e3a2 1-10000
+day-06/GQS.slnx
+  s_9553cc8dfe1ed7::t_7e29927428b47d 1-4
+day-06/GQS/GQS.csproj
+  s_9553cc8dfe1ed7::t_0da443a784f882 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5dc321377063c5e58a93c223e015ec716a7002c2",
+  "prompts": {},
+  "sessions": {
+    "s_9553cc8dfe1ed7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9d9fa7c2-c4ef-48b8-8e82-da7e71e7c567",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    },
+    "s_de79831ce76c3c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "700c3a07-7c24-4eea-b355-3a2f4c57df9a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
