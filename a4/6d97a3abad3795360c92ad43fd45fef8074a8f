@@ -1,0 +1,46 @@
+README.md
+  h_0a88d9aba8622a 14-15
+day-07/README.md
+  h_0a88d9aba8622a 1-184
+day-07/pom.xml
+  h_0a88d9aba8622a 1-59
+day-07/src/main/java/workshop/System.java
+  h_0a88d9aba8622a 1-24
+day-07/src/main/java/workshop/TimeFormatter.java
+  h_0a88d9aba8622a 1-16
+day-07/src/main/java/workshop/Timer.java
+  h_0a88d9aba8622a 1-8
+day-07/src/main/java/workshop/UtcTimer.java
+  h_0a88d9aba8622a 1-11
+day-07/src/main/java/workshop/Workshop.java
+  h_0a88d9aba8622a 1-41
+day-07/src/main/java/workshop/event/AssemblyEvent.java
+  h_0a88d9aba8622a 1-20
+day-07/src/main/java/workshop/event/LoginEvent.java
+  h_0a88d9aba8622a 1-13
+day-07/src/main/java/workshop/event/LogoutEvent.java
+  h_0a88d9aba8622a 1-14
+day-07/src/main/java/workshop/event/PackagingEvent.java
+  h_0a88d9aba8622a 1-20
+day-07/src/main/java/workshop/event/RepairEvent.java
+  h_0a88d9aba8622a 1-18
+day-07/src/main/java/workshop/event/WorkshopEvent.java
+  h_0a88d9aba8622a 1-9
+day-07/src/test/java/workshop/FakeTimer.java
+  h_0a88d9aba8622a 1-24
+day-07/src/test/java/workshop/WorkshopTest.java
+  h_0a88d9aba8622a 1-45
+day-07/src/test/java/workshop/WorkshopTest.timeline_should_be_in_correct_times_order.approved.txt
+  h_0a88d9aba8622a 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a46d97a3abad3795360c92ad43fd45fef8074a8f",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
