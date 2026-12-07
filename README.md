@@ -12,3 +12,4 @@ Ce repository contient mes résolutions du [calendrier de l'Avent Coda](https://
 | 04       | [Un rythme instable](day-04/src/main/scala/traineau/Clochette.scala)             | 🗼 `scala`       |
 | 05       | [Un classement sous influence](day-05/README.md)             | 📊 `sql`       |
 | 06       | [Un système trop fragile](day-06/GQS/Parser.cs)             | #️⃣ `C#`       |
+| 07       | [Une disparition ?](day-07/README.md)                                 | ☕️ `java`       |
