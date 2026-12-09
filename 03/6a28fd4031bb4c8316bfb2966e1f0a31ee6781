@@ -1,0 +1,16 @@
+README.md
+  h_0a88d9aba8622a 15-16
+day-08/README.md
+  h_0a88d9aba8622a 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "036a28fd4031bb4c8316bfb2966e1f0a31ee6781",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
