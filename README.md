@@ -13,3 +13,4 @@ Ce repository contient mes résolutions du [calendrier de l'Avent Coda](https://
 | 05       | [Un classement sous influence](day-05/README.md)             | 📊 `sql`       |
 | 06       | [Un système trop fragile](day-06/GQS/Parser.cs)             | #️⃣ `C#`       |
 | 07       | [Une disparition ?](day-07/README.md)                                 | ☕️ `java`       |
+| 08       | [Les températures fracturées](day-08/README.md)                                 | `Miro`       |
