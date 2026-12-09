@@ -1,0 +1,28 @@
+README.md
+  h_0a88d9aba8622a 16-17
+day-09/PortalDetector.Tests/PortalDetectionTests.fs
+  h_0a88d9aba8622a 1-104
+day-09/PortalDetector.Tests/PortalDetector.Tests.fsproj
+  h_0a88d9aba8622a 1-32
+day-09/PortalDetector.Tests/measures
+  h_0a88d9aba8622a 1-99999
+day-09/PortalDetector.Tests/sample
+  h_0a88d9aba8622a 1-10
+day-09/PortalDetector.slnx
+  h_0a88d9aba8622a 1-4
+day-09/PortalDetector/Portal.fs
+  h_0a88d9aba8622a 1-47
+day-09/PortalDetector/PortalDetector.fsproj
+  h_0a88d9aba8622a 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8374c5dc3c0f2f56ad082dd0017c5bbe61df21d8",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
