@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PortalDetector.Tests/PortalDetector.Tests.fsproj" />
+  <Project Path="PortalDetector/PortalDetector.fsproj" />
+</Solution>
