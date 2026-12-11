@@ -1,0 +1,18 @@
+README.md
+  h_0a88d9aba8622a 17-18
+day-10/README.md
+  h_0a88d9aba8622a 1-61
+day-10/surveillance.log
+  h_0a88d9aba8622a 1-5001
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "91ad7d592ef0e120099cedcee7f5155218c107c5",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
