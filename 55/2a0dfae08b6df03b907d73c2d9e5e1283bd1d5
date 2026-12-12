@@ -1,0 +1,30 @@
+README.md
+  h_0a88d9aba8622a 18-19
+day-11/jest.config.js
+  h_0a88d9aba8622a 1-6
+day-11/package-lock.json
+  h_0a88d9aba8622a 1-3913
+day-11/package.json
+  h_0a88d9aba8622a 1-13
+day-11/src/rover.ts
+  h_0a88d9aba8622a 1-93
+day-11/tests/commands
+  h_0a88d9aba8622a 1
+day-11/tests/rover.spec.ts
+  h_0a88d9aba8622a 1-54
+day-11/tests/rover.truth.spec.ts
+  h_0a88d9aba8622a 1-17
+day-11/tsconfig.json
+  h_0a88d9aba8622a 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "552a0dfae08b6df03b907d73c2d9e5e1283bd1d5",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
