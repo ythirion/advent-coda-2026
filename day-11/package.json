@@ -1,0 +1,13 @@
+{
+  "name": "wall-u",
+  "version": "1.0.0",
+  "description": "Chapitre 11 - Wall-U : rover sous l'influence du Mind Flayer",
+  "devDependencies": {
+    "jest": "^29.4.6",
+    "ts-jest": "^29.4.6",
+    "@types/jest": "^29.4.6"
+  },
+  "scripts": {
+    "test": "jest"
+  }
+}

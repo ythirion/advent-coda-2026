@@ -16,3 +16,4 @@ Ce repository contient mes résolutions du [calendrier de l'Avent Coda](https://
 | 08       | [Les températures fracturées](day-08/README.md)                                 | `Miro`       |
 | 09       | [Le détecteur de portails](day-09/PortalDetector/Portal.fs)                                 | ❤️ `F#`       |
 | 10       | [La traque](day-10/README.md)                                 | 🐚 `shell`      |
+| 11       | [Wall-U](day-11/src/rover.ts)                                 | 🏷️ `typescript`      |
