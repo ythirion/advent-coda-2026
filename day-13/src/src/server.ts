@@ -41,3 +41,10 @@ app.use((_error: unknown, _request: Request, response: Response, _next: NextFunc
     sendPage404(response));
 
 export const server = app.listen(PORT, () => console.log(`Rover listening on port ${PORT}`));
+
+// Dans un conteneur, node tourne en PID 1 : sans handler, il ignore SIGTERM
+// et `docker stop` attend son timeout avant de le tuer.
+const shutdown = () => server.close(() => process.exit(0));
+
+process.on("SIGTERM", shutdown);
+process.on("SIGINT", shutdown);

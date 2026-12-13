@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.gitignore
+.idea
+.DS_Store
+**/.DS_Store
+tests
+jest.config.cjs
+rover.http
+Dockerfile
+.dockerignore
+*.md
