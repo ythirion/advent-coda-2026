@@ -1,0 +1,25 @@
+day-13/README.md
+  s_6473dd1a1ec62f::t_bbcdd5cdc44c37 1-6,8-9,11,13-14,16-17,19-42,44-47,49,51-54,56-75,78-97,100-121,123-173,176-227,230-250,252-253,256-319,321-323
+day-13/src/.dockerignore
+  s_6473dd1a1ec62f::t_0262fdfd993c5e 1-13
+day-13/src/package-lock.json
+  s_6473dd1a1ec62f::t_51a1196b13bc74 18,543-545,560-562,577-579,594-596,611-613,628-630,645-647,662-664,679-681,696-698,713-715,730-732,747-749,764-766,781-783,798-800,815-817,832-834,849-851,866-868,883-885,900-902,917-919,934-936,951-953,968-970,2614-2616,2627-2652,5324-5807
+day-13/src/package.json
+  s_6473dd1a1ec62f::t_a8beccc8def827 15,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4f830bbe7e1a5d0fc143d53a424db3ddde13b3ef",
+  "prompts": {},
+  "sessions": {
+    "s_6473dd1a1ec62f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "233c081b-9f57-4625-87f4-30470405d131",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
