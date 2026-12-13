@@ -1,0 +1,85 @@
+@import url("/fonts/fonts.css");
+
+:root {
+    --night: #050b16;
+    --navy: #0b1a2e;
+    --upside-red: #e3262b;
+    --neon-blue: #4fa9e6;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    background: var(--night);
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 48px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Montserrat", system-ui, sans-serif;
+    color: #e8eef6;
+    overflow-x: hidden;
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(227, 38, 43, 0.18), transparent 45%),
+        radial-gradient(ellipse at 50% 60%, var(--navy), var(--night) 70%);
+}
+
+/* Le filet rouge du calendrier + les scanlines du vieux téléviseur */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+    background:
+        linear-gradient(var(--upside-red), var(--upside-red)) top / 100% 3px no-repeat,
+        repeating-linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px);
+    box-shadow: inset 0 3px 24px -6px rgba(227, 38, 43, 0.8);
+}
+
+/* Les spores de l'Upside Down qui flottent */
+body::after {
+    content: "";
+    position: fixed;
+    inset: -20% 0 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.55;
+    background-image:
+        radial-gradient(2px 2px at 10% 20%, #fff, transparent),
+        radial-gradient(3px 3px at 25% 70%, #cfe6ff, transparent),
+        radial-gradient(2px 2px at 40% 40%, #fff, transparent),
+        radial-gradient(2px 2px at 55% 85%, #fff, transparent),
+        radial-gradient(3px 3px at 70% 15%, #cfe6ff, transparent),
+        radial-gradient(2px 2px at 82% 55%, #fff, transparent),
+        radial-gradient(2px 2px at 93% 30%, #fff, transparent),
+        radial-gradient(3px 3px at 5% 90%, #cfe6ff, transparent);
+    background-size: 600px 600px;
+    filter: blur(0.6px);
+    animation: spores 40s linear infinite;
+}
+
+@keyframes spores {
+    from { transform: translateY(0); }
+    to { transform: translateY(-600px); }
+}
+
+lights-wall-404 {
+    position: relative;
+    z-index: 3;
+    width: min(100%, 860px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body::after {
+        animation: none;
+    }
+}

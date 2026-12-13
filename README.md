@@ -18,3 +18,4 @@ Ce repository contient mes résolutions du [calendrier de l'Avent Coda](https://
 | 10       | [La traque](day-10/README.md)                                 | 🐚 `shell`      |
 | 11       | [Wall-U](day-11/src/rover.ts)                                 | 🏷️ `typescript`      |
 | 12       | [404 : Mind Flayer not found](day-12/index.html)                                 | 🎨 `html/css/js`      |
+| 13       | [The Upside Rover](day-13/README.md)                                 | 🐳 `docker`      |
