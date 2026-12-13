@@ -1,0 +1,37 @@
+day-13/README.md
+  s_6473dd1a1ec62f::t_a0e8651ab4c689 1-101
+day-13/src/package.json
+  s_6473dd1a1ec62f::t_f99ce69327bb9a 1-27
+day-13/src/src/public/404.html
+  s_6473dd1a1ec62f::t_336ed46ebc5041 1-15
+day-13/src/src/public/fonts/fonts.css
+  s_6473dd1a1ec62f::t_ad17d55e231b6c 1-24
+day-13/src/src/public/lights-wall-404.css
+  s_6473dd1a1ec62f::t_f3a1e29d12ed79 1-485
+day-13/src/src/public/lights-wall-404.js
+  s_6473dd1a1ec62f::t_b810d4e39d8581 1-77
+day-13/src/src/public/styles.css
+  s_6473dd1a1ec62f::t_f418af808bfe20 1-85
+day-13/src/src/server.ts
+  s_6473dd1a1ec62f::t_958e64fe4b9e1f 1-43
+day-13/src/tests/rover.spec.ts
+  s_6473dd1a1ec62f::t_1034f35ad405ec 1-54
+day-13/src/tests/server.spec.ts
+  s_6473dd1a1ec62f::t_1406405c306c8e 1-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2c0e88ec44ec102fd72e2accca1eacfcb4c1fd36",
+  "prompts": {},
+  "sessions": {
+    "s_6473dd1a1ec62f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "233c081b-9f57-4625-87f4-30470405d131",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
