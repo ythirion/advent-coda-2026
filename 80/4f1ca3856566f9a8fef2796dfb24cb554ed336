@@ -1,0 +1,19 @@
+.github/workflows/deploy-day-12.yml
+  s_de79831ce76c3c::t_6be09952b553e4 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "804f1ca3856566f9a8fef2796dfb24cb554ed336",
+  "prompts": {},
+  "sessions": {
+    "s_de79831ce76c3c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "700c3a07-7c24-4eea-b355-3a2f4c57df9a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
