@@ -1,0 +1,19 @@
+README.md
+  s_2d4a0673f386c6::t_f4b1832e34bbe3 21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "00b49a2a447d303ee79818b2e9181921ba54530f",
+  "prompts": {},
+  "sessions": {
+    "s_2d4a0673f386c6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "afce5690-c952-44d5-829c-81c334568b11",
+        "model": "unknown"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
