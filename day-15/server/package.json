@@ -1,0 +1,14 @@
+
+{
+  "name": "elfcloud-routeplanner",
+  "version": "2.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "cookie-parser": "^1.4.6"
+  }
+}

@@ -1,0 +1,167 @@
+:root {
+    --lotr-green: #d4af37;
+    --lotr-dark-brown: #5e4b1f;
+    --lotr-black: #1a1a1a;
+    --lotr-dark: #2e2e2e;
+    --lotr-green-glow: rgba(212, 175, 55, 0.5);
+    --lotr-green-shadow: rgba(212, 175, 55, 0.3);
+
+    --primary-color: #1a1a1a;
+    --background-gradient: linear-gradient(180deg, #1a1a1a, #000000);
+
+    --white: #f5f5dc;
+    --text-dark: #1a1a1a;
+    --text-light: #d4af37;
+    --text-gray: #8b4513;
+
+    --border-light: rgba(255, 31, 37, 0.3);
+    --shadow: rgba(212, 175, 55, 0.4);
+
+    --christmas-red: #8b0000;
+    --christmas-green: #2e8b57;
+    --christmas-gold: #d4af37;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: var(--background-gradient);
+    color: var(--white);
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+    border-bottom: 1px solid var(--border-light);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    color: var(--lotr-green);
+    text-shadow: 0 0 10px var(--lotr-green-glow);
+}
+
+header p {
+    margin-top: 0.5rem;
+    color: var(--text-gray);
+    font-style: italic;
+}
+
+main {
+    max-width: 600px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+}
+
+.card {
+    background: rgba(26, 26, 26, 0.9);
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 0 20px var(--shadow);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: var(--christmas-gold);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 0.5rem;
+}
+
+label {
+    display: block;
+    margin-top: 1.2rem;
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+select {
+    width: 100%;
+    margin-top: 0.4rem;
+    padding: 0.6rem;
+    background: var(--lotr-dark);
+    color: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 0.7rem;
+    background: var(--christmas-green);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 0 10px var(--lotr-green-shadow);
+}
+
+button:hover {
+    background: var(--lotr-green);
+    color: var(--text-dark);
+    box-shadow: 0 0 15px var(--lotr-green-glow);
+}
+
+.result pre {
+    background: var(--lotr-black);
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+    padding: 1rem;
+    color: var(--white);
+    overflow-x: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--text-gray);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--border-light);
+}
+
+button {
+    background: var(--christmas-gold);
+    border: none;
+    cursor: pointer;
+}
+
+button.close {
+    background: transparent;
+    color: var(--christmas-gold);
+    border: 1px solid var(--christmas-gold);
+    margin-top: 1rem;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.modal-content {
+    background: var(--christmas-red);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 0 25px var(--christmas-gold);
+}
+
+.hidden {
+    display: none;
+}

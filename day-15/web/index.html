@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <title>ElfCloud</title>
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+
+<header>
+    <h1>ElfCloud RoutePlanner</h1>
+    <p>La sagesse des lutins au service des itinéraires</p>
+</header>
+
+<main>
+    <div class="card">
+        <h2>Calculer un itinéraire</h2>
+        <label>Départ</label>
+        <select id="from"></select>
+        <label>Arrivée</label>
+        <select id="to"></select>
+
+        <label class="premium-toggle">
+            <input id="premiumToggle" type="checkbox"/>
+            Activer le mode Premium ✨ (sans pubs)
+        </label>
+
+        <button id="compute">Tracer la route</button>
+    </div>
+
+    <div class="card result">
+        <h2>Résultat</h2>
+        <pre id="output">-</pre>
+    </div>
+</main>
+
+<!-- Invasive Ad Modal -->
+<div class="modal hidden" id="adModal">
+    <div class="modal-content">
+        <h3>✨ Message important ✨</h3>
+        <p id="adText"></p>
+        <button id="cta">Passer Premium maintenant</button>
+        <button class="close" id="closeAd">Fermer</button>
+    </div>
+</div>
+
+<footer>
+    <small>ElfCloud™ - Une magie gratuite… avec compromis</small>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
