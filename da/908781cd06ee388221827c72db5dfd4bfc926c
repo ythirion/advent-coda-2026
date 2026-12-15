@@ -1,0 +1,28 @@
+day-14/README.md
+  s_2d4a0673f386c6::t_5362b8b53c657d 149,177-178,181,240-241,255,258,261,264,272-274,276-277,280
+  s_2d4a0673f386c6::t_e04be60b015838 1-148,150-176,182-239,242-254,256-257,259-260,262-263,265-271,281,284-285,305-306
+  s_2d4a0673f386c6::t_1ee8e44ecd819f 179-180,275,278-279,282-283,286-304
+day-14/src/Authentication.Benchmark/SleighBenchmarks.cs
+  s_2d4a0673f386c6::t_53484d297f63bf 1-28,30-37,42,44
+  s_2d4a0673f386c6::t_432deeb1ab06a2 29,38-41,43
+day-14/src/Authentication/SleighV3.cs
+  s_2d4a0673f386c6::t_432deeb1ab06a2 1-68
+day-14/src/Authentication.Tests/SleighTests.cs
+  s_2d4a0673f386c6::t_432deeb1ab06a2 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "da908781cd06ee388221827c72db5dfd4bfc926c",
+  "prompts": {},
+  "sessions": {
+    "s_2d4a0673f386c6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "afce5690-c952-44d5-829c-81c334568b11",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
