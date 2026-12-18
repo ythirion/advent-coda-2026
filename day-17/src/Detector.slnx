@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Detector.Tests/Detector.Tests.csproj" />
+  <Project Path="Detector/Detector.csproj" />
+</Solution>
