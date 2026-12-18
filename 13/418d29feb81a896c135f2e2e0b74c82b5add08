@@ -1,0 +1,35 @@
+README.md
+  h_0a88d9aba8622a 24-25
+  h_0a88d9aba8622a 13-23
+day-16/Cargo.toml
+  h_0a88d9aba8622a 1-7
+day-16/rsc/message
+  h_0a88d9aba8622a 1-4
+day-16/src/main.rs
+  h_0a88d9aba8622a 1-55
+day-16/src/tests.rs
+  h_0a88d9aba8622a 1-47
+day-17/README.md
+  h_0a88d9aba8622a 1-134
+day-17/src/Detector.Tests/Detector.Tests.csproj
+  h_0a88d9aba8622a 1-33
+day-17/src/Detector.Tests/MindFlayerShould.cs
+  h_0a88d9aba8622a 1-27
+day-17/src/Detector.slnx
+  h_0a88d9aba8622a 1-4
+day-17/src/Detector/Detector.csproj
+  h_0a88d9aba8622a 1-9
+day-17/src/Detector/MindFlayerDetector.cs
+  h_0a88d9aba8622a 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "13418d29feb81a896c135f2e2e0b74c82b5add08",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
