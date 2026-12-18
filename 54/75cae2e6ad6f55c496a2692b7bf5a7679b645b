@@ -1,0 +1,36 @@
+README.md
+  h_0a88d9aba8622a 25-26
+day-18/pom.xml
+  h_0a88d9aba8622a 1-65
+day-18/src/main/java/sleigh/Business.java
+  h_0a88d9aba8622a 1-59
+day-18/src/main/java/sleigh/dependencies/Factory.java
+  h_0a88d9aba8622a 1-19
+day-18/src/main/java/sleigh/dependencies/Inventory.java
+  h_0a88d9aba8622a 1-18
+day-18/src/main/java/sleigh/dependencies/WishList.java
+  h_0a88d9aba8622a 1-19
+day-18/src/main/java/sleigh/models/Child.java
+  h_0a88d9aba8622a 1-4
+day-18/src/main/java/sleigh/models/Gift.java
+  h_0a88d9aba8622a 1-4
+day-18/src/main/java/sleigh/models/ManufacturedGift.java
+  h_0a88d9aba8622a 1-4
+day-18/src/main/java/sleigh/models/NonDeliverableGift.java
+  h_0a88d9aba8622a 1-4
+day-18/src/main/java/sleigh/models/Sleigh.java
+  h_0a88d9aba8622a 1-8
+day-18/src/test/java/sleigh/BusinessTests.java
+  h_0a88d9aba8622a 1-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5475cae2e6ad6f55c496a2692b7bf5a7679b645b",
+  "prompts": {},
+  "humans": {
+    "h_0a88d9aba8622a": {
+      "author": "Yoan Thirion <yoan.thirion@gmail.com>"
+    }
+  }
+}
